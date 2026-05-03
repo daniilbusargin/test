@@ -1,0 +1,11 @@
+# One KEY=VALUE per line — sourced by the deploy script.
+# Copy from .env.example and fill in real values.
+YANDEX_API_KEY=AQVN...
+YANDEX_FOLDER_ID=b1g...
+PUBLIC_BASE_URL=https://<container-id>.containers.yandexcloud.net
+TTS_VOICE=alena
+TTS_SPEED=1.1
+STT_LANGUAGE=ru-RU
+LOG_DIR=/tmp/logs
+SESSION_TTL=3600
+EXOLVE_WEBHOOK_SECRET=
