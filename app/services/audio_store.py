@@ -1,3 +1,5 @@
+from __future__ import annotations
+
 """
 Temporary audio file store — saves TTS output so Exolve can fetch it via URL.
 

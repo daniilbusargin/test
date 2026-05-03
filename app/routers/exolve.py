@@ -1,3 +1,5 @@
+from __future__ import annotations
+
 """
 MTS Exolve Voice API webhook router.
 
